@@ -9,6 +9,9 @@
 [![Time](https://img.shields.io/badge/time-about%208%20hours-f59e0b?style=for-the-badge&labelColor=0b1020)](#️-how-long-it-takes)
 [![Cost](https://img.shields.io/badge/cost%20to%20practise-%240-22c55e?style=for-the-badge&labelColor=0b1020)](GETTING-STARTED.md)
 
+
+> **The code for this course is in [`files/`](files).** Three scripts that prove DNS, network and HTTP work, so you can name the failing layer instead of guessing.
+
 ### 👋 Never worked in tech? You are in exactly the right place.
 
 **Coraxshift DevOps Academy** · *Learn. Build. Deploy. Grow.*

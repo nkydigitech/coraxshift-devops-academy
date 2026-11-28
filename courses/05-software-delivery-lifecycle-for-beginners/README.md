@@ -9,6 +9,9 @@
 [![Time](https://img.shields.io/badge/time-about%2010%20hours-f59e0b?style=for-the-badge&labelColor=0b1020)](#️-how-long-it-takes)
 [![Cost](https://img.shields.io/badge/cost%20to%20practise-%240-22c55e?style=for-the-badge&labelColor=0b1020)](GETTING-STARTED.md)
 
+
+> **The code for this course is in [`files/`](files).** A deployment simulation that fails its health check and rolls back, plus a delivery plan, runbook and release checklist.
+
 ### 👋 From a vague idea to a safe release: how real teams deliver software.
 
 **Coraxshift DevOps Academy** · *Learn. Build. Deploy. Grow.*

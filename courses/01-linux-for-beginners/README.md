@@ -9,6 +9,9 @@
 [![Time](https://img.shields.io/badge/time-about%2010.5%20hours-f59e0b?style=for-the-badge&labelColor=0b1020)](#-how-long-it-takes)
 [![Cost](https://img.shields.io/badge/cloud%20cost-%240-22c55e?style=for-the-badge&labelColor=0b1020)](GETTING-STARTED.md)
 
+
+> **The code for this course is in [`files/`](files).** Five scripts that build a practice folder, change permissions, find a CPU hog and clean up.
+
 ### 👋 Never used Linux before? You are in exactly the right place.
 
 **Coraxshift DevOps Academy** · *Learn. Build. Deploy. Grow.*

@@ -10,6 +10,9 @@
 
 ---
 
+
+> **The code for this course is in [`files/`](files).** A verifier that checks your capstone for the evidence a reviewer will grade, plus an architecture template, README template and demo script.
+
 ## What this course is
 
 This is where the twelve courses before it become one story. You take CoraxReads, the app you have been shipping in pieces, and show it running like a real service: built by a pipeline, deployed by Git, watched by dashboards, and recoverable when something breaks.
